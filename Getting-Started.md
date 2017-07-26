@@ -22,11 +22,18 @@ virtualenv venv --python=python3
 pip install -r requirements.txt
 ```
 
-## Start Server
+## Setting & Make Database
 
 ```sh
 # Set Django Setting module: production or local usage
 # production just copy from local.py, change SECRET_KEY and Database Configuration
 export DJANGO_SETTINGS_MODULE=lms.settings.local
+python manage.py migrate
+```
+
+## Create SuperUser & RunServer
+
+```
+python manage.py createsuperuser
 python manage.py runserver
 ```

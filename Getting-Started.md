@@ -28,7 +28,7 @@ pip install -r requirements.txt
 # Set Django Setting module: production or local usage
 # production just copy from local.py, change SECRET_KEY and Database Configuration
 export DJANGO_SETTINGS_MODULE=lms.settings.local
-python manage.py migrate
+python manage.py migrate --run-syncdb
 ```
 
 ## Create SuperUser & RunServer
